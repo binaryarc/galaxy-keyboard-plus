@@ -2,7 +2,7 @@
 //   agent any
 
 //   environment {
-//     FIREBASE_APP_ID = '1:189536895445:android:783ed885fd7c4b896bfd5c'
+//     FIREBASE_APP_ID = 'YOUR_FIREBASE_APP_ID'
 //   }
 
 //   stages {
