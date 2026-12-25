@@ -20,8 +20,8 @@ const OAUTH_PATH = path.join(CONFIG_DIR, "gcp-oauth.keys.json");
 const CREDENTIALS_PATH = path.join(CONFIG_DIR, "credentials.json");
 
 // OAuth 클라이언트 설정 (발급자용 설정 활용)
-const OAUTH_CLIENT_ID = "707596761486-2nanfg75jmj5c05jqndshb7splbuei8a.apps.googleusercontent.com";
-const OAUTH_CLIENT_SECRET = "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";
+const OAUTH_CLIENT_ID = "YOUR_GOOGLE_CLIENT_ID";
+const OAUTH_CLIENT_SECRET = "YOUR_GOOGLE_CLIENT_SECRET";
 const OAUTH_REDIRECT_URI = "http://localhost:3000/oauth2callback";
 
 // OAuth 인증 관리 함수
